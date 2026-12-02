@@ -17,7 +17,6 @@ function Navbar() {
         <NavLink to="/cart" className="cart-icon">
   🛒 <span>{cartCount}</span>
 </NavLink>
-        <NavLink to="/ulasan">Ulasan</NavLink>
       </div>
     </nav>
   );

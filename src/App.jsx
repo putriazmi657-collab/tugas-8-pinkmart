@@ -4,9 +4,7 @@ import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import ProductDetail from "./pages/ProductDetail";
 import Favorites from "./pages/Favorites";
-import Reviews from "./pages/Reviews";
 import Cart from "./pages/Cart";
-import Checkout from "./pages/Checkout";
 
 function MainLayout() {
   return (
@@ -36,9 +34,7 @@ function App() {
         <Route index element={<Home />} />
         <Route path="produk/:id" element={<ProductDetail />} />
         <Route path="favorit" element={<Favorites />} />
-        <Route path="ulasan" element={<Reviews />} />
         <Route path="cart" element={<Cart />} />
-        <Route path="checkout" element={<Checkout />} />
       </Route>
 
       <Route path="*" element={<NotFound />} />

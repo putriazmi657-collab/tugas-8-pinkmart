@@ -13,7 +13,7 @@ function Cart() {
     <main className="cart-page">
       <section className="page-heading">
         <h1>Keranjang Belanja</h1>
-        <p>Periksa produk pilihanmu sebelum checkout.</p>
+        <p>Periksa dan atur produk pilihanmu sebelum berbelanja.</p>
       </section>
 
       {cart.length === 0 ? (
@@ -75,10 +75,6 @@ function Cart() {
               Total Belanja:
               <strong> ${cartTotal.toFixed(2)}</strong>
             </p>
-
-            <Link to="/checkout" className="checkout-button">
-              Lanjut Checkout
-            </Link>
           </div>
         </>
       )}
